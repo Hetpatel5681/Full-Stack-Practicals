@@ -1,0 +1,66 @@
+.header{
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/slider_1.png') no-repeat;
+    background-size: contain;
+    position: relative;
+}
+
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5w;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6vw;
+    padding: 1vw 0;
+    animation: fadeIn 3s; 
+}
+
+.header-contents h2{
+    font-size: max(4.4vw,22px);
+    color: white;
+    font-weight: 500;
+    margin-bottom: 1vw;
+}
+
+.header-contents p{
+    font-size: 1.2vw;
+    color: white;
+    margin-bottom: 1.5vw;
+    line-height: 1,6;
+}
+
+.header-contents button{
+    background-color: white;
+    font-size: max(1vw,13px);;
+    color: #747474;
+    border: none;
+    font-weight: 500;
+    padding: 1vw 2.2vw;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.header-contents button:hover {
+    background-color: #f1f1f1;
+}
+@media(max-width:1050px){
+    .header-contents{
+        max-width: 45%;
+    }
+}
+@media(max-width:750px){
+    .header-contents{
+        max-width: 65%;
+    }
+    .header-contents p{
+        display: none;
+    }
+    .header-contents button{
+        padding: 2vw 4vw; 
+    }
+}

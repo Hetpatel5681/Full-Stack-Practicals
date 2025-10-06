@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h2 {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.vote-box {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.vote-btn {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.js-btn {
+    background-color: #f7df1e;
+    /* JS Yellow */
+    color: #000;
+}
+
+.py-btn {
+    background-color: #306998;
+    /* Python Blue */
+    color: #fff;
+}
+
+.java-btn {
+    background-color: #b07219;
+    /* Java Brown */
+    color: #fff;
+}
+
+.vote-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+#results {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #333;
+}

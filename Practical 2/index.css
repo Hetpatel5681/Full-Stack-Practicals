@@ -1,0 +1,43 @@
+body {
+    background-color: #c0392b;
+    /* red background */
+    color: black;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.weather-container {
+    text-align: center;
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input,
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+}
+
+button {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ecf0f1;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+}
